@@ -25,7 +25,7 @@ The rules combine writing standards, web readability research, documentation gui
 
 ### 1. Manually as direct instructions
 
-Give [the ruleset](WRITING.md) to an AI and tell it to apply the rules with their stated precedence and medium routing. The high-density instructions (~5400 words) counter regular sentence structure, generic phrasing, parallel enumeration, overly neat conclusions, meaning drift during editing, and other model defaults.
+Give [the ruleset](WRITING.md) to an AI and tell it to apply the rules with their stated precedence and medium routing. The high-density instructions (~6100 words) counter regular sentence structure, generic phrasing, parallel enumeration, overly neat conclusions, meaning drift during editing, and other model defaults.
 
 One pattern that works well: ask for a first draft with the rules applied, then request an audit of that draft against the required checks, and have the model rewrite based on what the audit caught. Repeat one or two more times if the text is on a larger side. Further rewrites after that usually circulate around the same model-level limitations.
 
@@ -50,7 +50,7 @@ The skill description is scoped to reader-facing prose, including articles, blog
 
 ### 4. Mini as a section in AGENTS.md
 
-[WRITING-mini.md](WRITING-mini.md) is ~330 words and fits on one screen. The highest-impact behavior is compressed into eight imperative bullets. It is designed for a persistent section in global AGENTS.md or CLAUDE.md, where the rules stay present without dominating context.
+[WRITING-mini.md](WRITING-mini.md) is ~360 words and fits on one screen. The highest-impact behavior is compressed into eight imperative bullets. It is designed for a persistent section in global AGENTS.md or CLAUDE.md, where the rules stay present without dominating context.
 
 ## See also
 

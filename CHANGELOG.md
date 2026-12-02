@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.4.3
+
+- Replaced the default five-stage progression with guidance on ordering an argument around what the reader needs to know next. Place a qualification where it first affects a conclusion, and keep chronology when timing explains what people knew or could do.
+- Clarified when sections should stand alone. Each lookup entry supplies or links the context it needs, procedures put prerequisites before the steps that use them, and comparisons keep parallel fields.
+- Added a check before sentence polishing for substantial drafts and authorized structural edits. Compare the title, lead, and headings with what the body establishes, and cut agendas or recaps that only repeat the point.
+- Made repeated patterns a cue to inspect what each occurrence does. The checks preserve repetition that serves navigation, comparison, emphasis, or safety.
+- Carried the structural guidance into the 1,500-word compact edition and the mini's eight Style bullets. Linked all eight references from the packaged skill, which retains all 14 full-edition sections verbatim.
+
 ## v1.4.2
 
 - Clarified precedence across safeguards, user instructions, task scope, medium routing, core rules, workflow, checks, diagnostics, and watchlists without changing their editorial policy.
